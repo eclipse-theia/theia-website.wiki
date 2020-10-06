@@ -58,7 +58,7 @@ We assume that the copyright of work done by people employed by TypeFox, Ericsso
 
 Typefox / Gitpod:
 
-- [TO BE CONFIRMED] Nisar Hassan Naqvi <syednisarhassan12@gmail.com>, nisarhassan12 <syednisarhassan12@gmail.com>, Nisar Hassan Naqvi <46004116+nisarhassan12@users.noreply.github.com>, GH profile: https://github.com/nisarhassan12
+- [CONFIRMED] Nisar Hassan Naqvi <syednisarhassan12@gmail.com>, nisarhassan12 <syednisarhassan12@gmail.com>, Nisar Hassan Naqvi <46004116+nisarhassan12@users.noreply.github.com>, GH profile: https://github.com/nisarhassan12 . Nisar has [confirmed](https://github.com/theia-ide/theia-website/issues/122#issuecomment-704384705) that his contributions are owned by TypeFox
 - Sven Efftinge <sven.efftinge@typefox.io>, svenefftinge <sven.efftinge@typefox.io>
 - Jan Koehnlein <jan.koehnlein@typefox.io>
 - Anton Kosyakov <anton.kosyakov@typefox.io>
