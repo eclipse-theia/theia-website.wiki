@@ -56,24 +56,36 @@ $ git shortlog -sne
 
 We assume that the copyright of work done by people employed by TypeFox, Ericsson and Red Hat is owned by the respective company. As copyright owners, these companies need to approve the re-licensing.
 
-Typefox / Gitpod:
+### Typefox / Gitpod:
 
 - [CONFIRMED] Nisar Hassan Naqvi <syednisarhassan12@gmail.com>, nisarhassan12 <syednisarhassan12@gmail.com>, Nisar Hassan Naqvi <46004116+nisarhassan12@users.noreply.github.com>, GH profile: https://github.com/nisarhassan12 . Nisar has [confirmed](https://github.com/theia-ide/theia-website/issues/122#issuecomment-704384705) that his contributions are owned by TypeFox
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=syednisarhassan12%40gmail.com&type=commits)
 - Sven Efftinge <sven.efftinge@typefox.io>, svenefftinge <sven.efftinge@typefox.io>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=sven.efftinge%40typefox.io&type=commits)
 - Jan Koehnlein <jan.koehnlein@typefox.io>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=jan.koehnlein%40typefox.io&type=commits)
 - Anton Kosyakov <anton.kosyakov@typefox.io>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=anton.kosyakov%40typefox.io&type=commits)
 - Akos Kitta <1405703+kittaakos@users.noreply.github.com>, Akos Kitta <kittaakos@typefox.io>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=kittaakos%40typefox.io&type=commits)
 - Jan Keromnes <janx@linux.com>, Jan Keromnes <jan.keromnes@typefox.io>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?p=3&q=Jan+Keromnes&type=commits)
 
-Ericsson:
+### Ericsson:
+
 - vince-fugnitto <vincent.fugnitto@ericsson.com>, Vincent Fugnitto <vincent.fugnitto@ericsson.com>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=vincent.fugnitto%40ericsson.com&type=commits)
 - Paul Maréchal <paul.marechal@ericsson.com>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=paul.marechal%40ericsson.com&type=commits)
 - Daniel Ku <danieltomasku@gmail.com>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=danieltomasku%40gmail.com&type=commits)
 - Marc Dumais <marc.dumais@gmail.com>, Marc Dumais <marcdumais-work@users.noreply.github.com>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=marc.dumais%40gmail.com&type=commits)
 
-Red Hat:
+### Red Hat:
 
 - Florent BENOIT <fbenoit@redhat.com>, Florent Benoit <fbenoit@redhat.com>
+  - [see contributions](https://github.com/theia-ide/theia-website/search?q=fbenoit%40redhat.com&type=commits)
 
 ## Other individual contributors to seek permission from
 
