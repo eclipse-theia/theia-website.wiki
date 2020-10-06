@@ -95,7 +95,7 @@ The following command, to run on the root of the repo, with latest master branch
 git shortlog -sne | grep -i -v "@typefox.io\|@ericsson.com\|@redhat.com\|syednisarhassan12@gmail.com\|46004116+nisarhassan12@users.noreply.github.com\|1405703+kittaakos@users.noreply.github.com\|janx@linux.com\|danieltomasku@gmail.com\|marc.dumais@gmail.com\|marcdumais-work@users.noreply.github.com"
 ```
 
-As of 2018-06-20, we obtain the following:
+As of 2020-10-05, we obtain the following:
 
 ```
      2	micellius <micellius@gmail.com>
