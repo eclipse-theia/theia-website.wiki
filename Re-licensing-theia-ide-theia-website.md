@@ -124,10 +124,16 @@ Information about those contributors: Name, email used to contribute, GH profile
 - tstibbs <tstibbs@users.noreply.github.com>, [GH profile](https://github.com/tstibbs)
   - commit: [60291e5583614946ea34d82d377dbc5fe1c4ffe1](https://github.com/theia-ide/theia-website/commit/60291e5583614946ea34d82d377dbc5fe1c4ffe1), "Adding instructions to composing applications to ensure downloaded plugins can be found"
 
-Interesting case: this commit was done by a bot that optimized the repo's images. I assume this has no copyright impacts? 
+Interesting case: this commit was done by a bot that optimized the repo's images. I assume this has no copyright impacts?
+__update: see the result of Sharon's investigation below. No further action required for this item__
 
 - ImgBotApp <ImgBotHelp@gmail.com>, [GH profile](https://github.com/ImgBotApp), https://imgbot.net/
   - commit: [9e56b05cb28649302cb6da885eb76e552d74d47d](https://github.com/theia-ide/theia-website/commit/9e56b05cb28649302cb6da885eb76e552d74d47d), "[ImgBot] Optimize images"
+
+Feedback from Sharon Corbett (sharon.corbett@eclipse-foundation.org):
+> A preliminary investigation indicates that https://github.com/dabutvin  (Copyright (c) 2017 Dan Butvinik ) is the copyright holder of the code/content of Imgbot if I'm understanding correctly.
+
+> According to his GitHub repo License File, the content is subject to the MIT.  As a result, I see no risk/issue in accepting this contribution under the MIT itself which allows for sublicensing...
 
 
 ## Obtaining permission to re-license contributions
