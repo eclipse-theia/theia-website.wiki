@@ -144,13 +144,6 @@ For others, we plan use email to reach-out to individual contributors, to ask fo
 
 Emails sent
 
-- 
-
-Permission pending:
-
-- **TypeFox**: permission for all contribution made in its name
-- **Red Hat**: permission for all contribution made in its name
-- **Ericsson**: permission for all contribution made in its name
 - micellius micellius@gmail.com
 - Ben Dover 3507758+Helianthella@users.noreply.github.com
 - Stefano Populin tefapopulin@gmail.com
@@ -158,11 +151,21 @@ Permission pending:
 - gumi git@gumi.ca
 - tstibbs tstibbs@users.noreply.github.com
 
-For anonymized GitHub email addresses, we may try to message on GitHub directly? 
+Permission pending:
+
+- **TypeFox**: permission for all contribution made in its name
+- **Red Hat**: permission for all contribution made in its name
+- **Ericsson**: permission for all contribution made in its name
+- micellius micellius@gmail.com
+
+For anonymized GitHub email addresses, we use issues such as #127
 
 Permission obtained:
-
-- 
+- Ben Dover 3507758+Helianthella@users.noreply.github.com
+- Stefano Populin tefapopulin@gmail.com
+- alainbernard alain.bernard1224@gmail.com
+- gumi git@gumi.ca
+- tstibbs tstibbs@users.noreply.github.com see #127
 
 Permission denied:
 
