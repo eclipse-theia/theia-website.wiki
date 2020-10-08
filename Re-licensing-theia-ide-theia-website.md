@@ -56,7 +56,7 @@ $ git shortlog -sne
 
 We assume that the copyright of work done by people employed by TypeFox, Ericsson and Red Hat is owned by the respective company. As copyright owners, these companies need to approve the re-licensing.
 
-### Typefox / Gitpod:
+### Typefox:
 
 - [CONFIRMED] Nisar Hassan Naqvi <syednisarhassan12@gmail.com>, nisarhassan12 <syednisarhassan12@gmail.com>, Nisar Hassan Naqvi <46004116+nisarhassan12@users.noreply.github.com>, GH profile: https://github.com/nisarhassan12 . Nisar has [confirmed](https://github.com/theia-ide/theia-website/issues/122#issuecomment-704384705) that his contributions are owned by TypeFox
   - [see contributions](https://github.com/theia-ide/theia-website/search?q=syednisarhassan12%40gmail.com&type=commits)
