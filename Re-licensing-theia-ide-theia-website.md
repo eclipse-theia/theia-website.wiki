@@ -87,6 +87,8 @@ We assume that the copyright of work done by people employed by TypeFox, Ericsso
 - Florent BENOIT <fbenoit@redhat.com>, Florent Benoit <fbenoit@redhat.com>
   - [see contributions](https://github.com/theia-ide/theia-website/search?q=fbenoit%40redhat.com&type=commits)
 
+__update: it has been determined, after discussion with Richard Fontana (Red Hat lawyer), that their contributions above does not contain IP, and so does not require permission to re-license.__
+
 ## Other individual contributors to seek permission from
 
 The following command, to run on the root of the repo, with latest master branch checked-out, filters-out commits already covered above. We need to get individual permission, from the contributors that are left, after that.
@@ -153,7 +155,8 @@ Emails sent
 
 Permission pending:
 
-- **Red Hat**: permission for all contribution made in its name
+- **Red Hat**: ~~permission for all contribution made in its name~~
+  - update: no permission required, see above.
 
 For anonymized GitHub email addresses, we use issues such as #127
 
@@ -171,3 +174,5 @@ Permission obtained:
 Permission denied:
 
 - none yet
+
+Status: all done!
