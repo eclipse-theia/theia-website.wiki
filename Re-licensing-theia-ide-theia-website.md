@@ -87,7 +87,9 @@ We assume that the copyright of work done by people employed by TypeFox, Ericsso
 - Florent BENOIT <fbenoit@redhat.com>, Florent Benoit <fbenoit@redhat.com>
   - [see contributions](https://github.com/theia-ide/theia-website/search?q=fbenoit%40redhat.com&type=commits)
 
-__update: it has been determined, after discussion with Richard Fontana (Red Hat lawyer), that their contributions above does not contain IP, and so does not require permission to re-license.__
+~~update: it has been determined, after discussion with Richard Fontana (Red Hat lawyer), that their contributions above does not contain IP, and so does not require permission to re-license.~~
+
+__update: the latest status is that we still require re-licensing permission for Red Hat's contributions. We are considering removing them if we can't get permission soon__
 
 ## Other individual contributors to seek permission from
 
@@ -140,7 +142,7 @@ Feedback from Sharon Corbett (sharon.corbett@eclipse-foundation.org):
 
 ## Obtaining permission to re-license contributions
 
-For contributions in the name of Ericsson, TypeFox and Red Hat, we will try to get blanket approval from the proper authorities within these companies.
+For contributions in the name of Ericsson, TypeFox ~~and Red Hat~~, we will try to get blanket approval from the proper authorities within these companies.
 
 For others, we plan use email to reach-out to individual contributors, to ask for permission to re-license their work. They can then accept or decline by replying to the email.
 
@@ -156,7 +158,8 @@ Emails sent
 Permission pending:
 
 - **Red Hat**: ~~permission for all contribution made in its name~~
-  - update: no permission required, see above.
+  - ~~update: no permission required, see above.~~
+  - alternatively we may remove Red Hat's commits
 
 For anonymized GitHub email addresses, we use issues such as #127
 
@@ -175,4 +178,4 @@ Permission denied:
 
 - none yet
 
-Status: all done!
+Status: ~~all done!~~ Pending
