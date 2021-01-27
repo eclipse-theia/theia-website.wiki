@@ -89,7 +89,9 @@ We assume that the copyright of work done by people employed by TypeFox, Ericsso
 
 ~~update: it has been determined, after discussion with Richard Fontana (Red Hat lawyer), that their contributions above does not contain IP, and so does not require permission to re-license.~~
 
-__update: the latest status is that we still require re-licensing permission for Red Hat's contributions. We are considering removing them if we can't get permission soon__
+~~update: the latest status is that we still require re-licensing permission for Red Hat's contributions. We are considering removing them if we can't get permission soon~~
+
+__Final update: re-licensing permission for Red Hat contributions has been obtained__
 
 ## Other individual contributors to seek permission from
 
@@ -142,7 +144,7 @@ Feedback from Sharon Corbett (sharon.corbett@eclipse-foundation.org):
 
 ## Obtaining permission to re-license contributions
 
-For contributions in the name of Ericsson, TypeFox ~~and Red Hat~~, we will try to get blanket approval from the proper authorities within these companies.
+For contributions in the name of Ericsson, TypeFox and Red Hat, we will try to get blanket approval from the proper authorities within these companies.
 
 For others, we plan use email to reach-out to individual contributors, to ask for permission to re-license their work. They can then accept or decline by replying to the email.
 
@@ -157,9 +159,7 @@ Emails sent
 
 Permission pending:
 
-- **Red Hat**: ~~permission for all contribution made in its name~~
-  - ~~update: no permission required, see above.~~
-  - alternatively we may remove Red Hat's commits
+- None
 
 For anonymized GitHub email addresses, we use issues such as #127
 
@@ -167,6 +167,7 @@ Permission obtained:
 
 - **TypeFox**: permission for all contribution made in its name
 - **Ericsson**: permission for all contribution made in its name
+- **Red Hat**: permission for all contribution made in its name
 - micellius micellius@gmail.com
 - Ben Dover 3507758+Helianthella@users.noreply.github.com
 - Stefano Populin tefapopulin@gmail.com
@@ -178,4 +179,4 @@ Permission denied:
 
 - none yet
 
-Status: ~~all done!~~ Pending
+Status: ~~all done!~~ ~~Pending~~ __Done__
